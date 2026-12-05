@@ -11,7 +11,7 @@ Survey every transparent bridge, then reach the harbor before the declination st
 | Move | WASD / arrow keys |
 | Rotate cross-filters | Q / E or mouse wheel |
 | Dash | Shift or Space |
-| Swap battery cells | X |
+| Swap battery cells | X | 
 | Pause / restart | P / R |
 | Pick level | 1 / 2 |
 | Start / continue | Enter or click |
