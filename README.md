@@ -8,7 +8,7 @@ Survey every transparent bridge, then reach the harbor before the declination st
 ## Controls
 | Action | Input | 
 |---|---| 
-| Move | WASD / arrow keys | 
+| Move | WASD / arrow keys |  
 | Rotate cross-filters | Q / E or mouse wheel | 
 | Dash | Shift or Space |
 | Swap battery cells | X | 
