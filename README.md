@@ -2,7 +2,7 @@
 
 A 2D physics puzzle built with HTML5 Canvas and plain JavaScript. No build step: open `index.html`.
 
-## Goal
+## Goal 
 Survey every transparent bridge, then reach the harbor before the declination storm arrives.
 
 ## Controls
